@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.0 — 2026-12-07
+
+- **Packaged for pip**: `pip install video-score-composer` now installs a real
+  package (`video_score_composer/`) with console scripts `vsc-scan` and
+  `vsc-render`, plus `python -m video_score_composer {scan|render}`.
+- `scripts/rhythm_scan.py` and `scripts/score_engine.py` are kept as thin wrappers,
+  so existing docs, CI paths and `selftest.py` keep working unchanged.
+- CI additionally builds and installs the wheel, then runs `vsc-render --help`,
+  so packaging cannot silently break.
+
 ## v1.0.0 — 2026-10-24
 
 First public release.

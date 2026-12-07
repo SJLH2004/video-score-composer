@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-score-composer"
+version = "1.1.0"
+description = "Compose an original score locked to your footage's motion - synthesised from oscillators, no samples, no licensing risk."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.21",
+    "pillow>=9.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/SJLH2004/video-score-composer"
+Source = "https://github.com/SJLH2004/video-score-composer"
+
+[project.scripts]
+vsc-scan = "video_score_composer.rhythm_scan:main"
+vsc-render = "video_score_composer.score_engine:main"
+
+[tool.setuptools]
+packages = ["video_score_composer"]

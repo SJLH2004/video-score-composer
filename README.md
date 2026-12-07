@@ -127,6 +127,20 @@ the chroma planes wrong (picture turns pink-green on phones).
 
 ## Quickstart
 
+### Install as a package
+
+```bash
+pip install video-score-composer
+
+vsc-scan promo.mov --out rhythm.json                  # video -> rhythm map
+vsc-render assets/example_arrangement.json score.wav  # arrangement -> audio
+```
+
+The package exposes two console commands: `vsc-scan` and `vsc-render`
+(equivalently `python -m video_score_composer {scan|render} ...`).
+
+### From a clone
+
 ```bash
 pip install -r requirements.txt          # numpy + pillow
 ffmpeg -version                          # must be on PATH for the scan step

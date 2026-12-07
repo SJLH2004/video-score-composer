@@ -34,3 +34,10 @@ jobs:
 
       - name: Self-test
         run: python selftest.py
+
+      # Packaging must not silently break: install the project as a package and
+      # exercise the module entry point.
+      - name: Package sanity
+        run: |
+          python -m pip install --no-deps .
+          python -m video_score_composer --help
