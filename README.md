@@ -1,6 +1,7 @@
 # video-score-composer
 
 [![CI](https://github.com/SJLH2004/video-score-composer/actions/workflows/ci.yml/badge.svg)](https://github.com/SJLH2004/video-score-composer/actions/workflows/ci.yml)
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![deps](https://img.shields.io/badge/cloud%20deps-none-success)
