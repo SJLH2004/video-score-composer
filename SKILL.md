@@ -1,6 +1,6 @@
 ---
 name: video-score-composer
-description: Compose original, royalty-free background music for a video or motion-graphics piece, with every musical cue locked to the actual motion in the picture. Use when the user asks to 配乐 / 加背景音乐 / BGM / 配一段音乐 / score a video / sync music to animation, for promos, title sequences, explainers, shorts and AE/PR exports. Synthesises the audio from scratch (numpy, no samples, no downloads) so the result is always usable and never a licensing risk.
+description: Compose original, royalty-free background music locked to the picture's motion (numpy synthesis, no samples, no downloads). Use for 配乐 / 加背景音乐 / BGM / 配一段音乐 / score a video / sync music to animation.
 agent_created: true
 ---
 
@@ -105,8 +105,8 @@ muxed MP4 and the standalone WAV so the user can re-level later.
 
 Optional — the rendered video already carries the final timing, and frame
 analysis is more faithful than keyframes. If the project itself is needed, read
-`references/parsing_notes.md` first: ExtendScript has no `JSON` object, and an
-agent sandbox can block the AE launcher outright.
+`references/parsing_notes.md` first: ExtendScript has no `JSON` object, and the
+AE launcher trips a sandbox block on this machine.
 
 ## Resources
 
